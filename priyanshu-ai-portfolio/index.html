@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Priyanshu Thakuria | AI &amp; GenAI Engineer Portfolio</title>
+    <meta name="description" content="Personal portfolio of Priyanshu Thakuria - AI & Generative AI Engineer specializing in Machine Learning, Agentic AI, RAG, LangGraph, and Python." />
+    <meta name="keywords" content="AI Engineer, Generative AI, Agentic AI, Machine Learning, RAG, LangChain, LangGraph, Python, Priyanshu Thakuria" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <!-- Dynamic Interactive Digital Neural Particles Background -->
+      <canvas id="particle-canvas" class="particle-canvas" aria-hidden="true"></canvas>
+
+      <!-- Fixed Header Navbar -->
+      <header id="navbar" class="navbar">
+        <div class="site-container navbar-inner">
+          <a href="#home" class="brand-link">
+            <div class="brand-icon-wrap">
+              <div class="brand-icon-inner">
+                <svg class="icon-svg brand-bot-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+              </div>
+            </div>
+            <span class="brand-name font-heading">PRIYANSHU THAKURIA</span>
+          </a>
+
+          <nav class="nav-desktop" aria-label="Primary Navigation">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#stack" class="nav-link">AI Stack</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#certifications" class="nav-link">Certifications</a>
+            <a href="#contact" class="nav-link">Contact</a>
+          </nav>
+
+          <button type="button" id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+            <svg id="icon-menu" class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            <svg id="icon-close" class="icon-lg hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-drawer" class="mobile-drawer glass-panel hidden">
+          <a href="#home" class="mobile-nav-link">Home</a>
+          <a href="#about" class="mobile-nav-link">About</a>
+          <a href="#stack" class="mobile-nav-link">AI Stack</a>
+          <a href="#projects" class="mobile-nav-link">Projects</a>
+          <a href="#certifications" class="mobile-nav-link">Certifications</a>
+          <a href="#contact" class="mobile-nav-link">Contact</a>
+        </div>
+      </header>
+
+      <!-- Main Sections -->
+      <main class="main-content">
+        <!-- HERO SECTION -->
+        <section id="home" class="hero-section bg-grid-pattern">
+          <div class="hero-glow hero-glow-blue" aria-hidden="true"></div>
+          <div class="hero-glow hero-glow-cyan" aria-hidden="true"></div>
+          <div class="hero-glow hero-glow-purple" aria-hidden="true"></div>
+
+          <div class="site-container hero-container">
+            <div class="hero-grid">
+              <!-- Left Column -->
+              <div class="hero-text-col hero-enter-up">
+                <h1 class="hero-title font-heading">
+                  <span class="hero-greeting">Hi, I'm</span>
+                  <span class="hero-name cosmic-gradient-text">Priyanshu</span>
+                </h1>
+
+                <div class="hero-subheading">
+                  <svg class="icon-md text-cyan shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>
+                  <span id="hero-subheading-text">Machine Learning • Generative AI • Agentic AI</span>
+                </div>
+
+                <p id="hero-description-text" class="hero-description">
+                  I build intelligent AI applications using Python, LLMs, RAG, LangChain, LangGraph and modern Generative AI technologies.
+                </p>
+
+                <div class="hero-ctas">
+                  <a href="#projects" class="btn-hero-primary">
+                    <span>View My Projects</span>
+                    <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                  </a>
+                </div>
+
+                <div id="hero-badges" class="hero-badges"></div>
+              </div>
+
+              <!-- Right Column: Talking Avatar -->
+              <div class="hero-avatar-col hero-enter-scale">
+                <div class="avatar-wrapper">
+                  <div id="avatar-card" class="avatar-card glass-panel">
+                    <div class="avatar-overlay" aria-hidden="true"></div>
+                    <img id="avatar-img" src="./priyanshu_portrait.jpg" alt="PRIYANSHU THAKURIA" class="avatar-img" />
+
+                    <!-- Soundwave Indicator -->
+                    <div id="soundwave-bar" class="soundwave-bar hidden" aria-live="polite">
+                      <div class="wave-pill wave-cyan animate-wave-1"></div>
+                      <div class="wave-pill wave-blue animate-wave-2"></div>
+                      <div class="wave-pill wave-indigo animate-wave-3"></div>
+                      <div class="wave-pill wave-cyan-light animate-wave-4"></div>
+                      <div class="wave-pill wave-blue-strong animate-wave-5"></div>
+                      <span class="soundwave-label">Voice Active</span>
+                    </div>
+
+                    <!-- Bottom Controls -->
+                    <div class="avatar-controls">
+                      <button type="button" id="speak-intro-btn" class="avatar-talk-btn">
+                        <span id="speak-intro-icon" class="inline-flex">
+                          <svg class="icon-sm icon-cyan-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                        </span>
+                        <span id="speak-intro-label">Talk to Priyanshu</span>
+                      </button>
+                      <button type="button" class="avatar-chat-btn open-talk-modal" title="Ask Voice AI Questions" aria-label="Ask Voice AI Questions">
+                        <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section-block section-dark">
+          <div class="site-container">
+            <div class="section-header reveal" data-reveal="up">
+              <h2 class="section-title font-heading">
+                About <span class="gradient-text-cyan-blue">Me</span>
+              </h2>
+              <div class="section-underline"></div>
+            </div>
+
+            <div class="about-grid">
+              <!-- Description Card -->
+              <div class="about-bio-card glass-panel reveal" data-reveal="left">
+                <div class="about-bg-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+                </div>
+
+                <h3 class="about-card-title font-heading">
+                  <span>Priyanshu Thakuria</span>
+                </h3>
+
+                <p id="about-text" class="about-paragraph"></p>
+
+                <div class="about-specs-wrap">
+                  <h4 class="mini-heading-cyan">Core Specialization Areas:</h4>
+                  <div id="about-specializations" class="specs-list"></div>
+                </div>
+              </div>
+
+              <!-- Highlight Cards -->
+              <div id="about-highlights" class="about-highlights-grid"></div>
+            </div>
+
+            <!-- Education Subsection -->
+            <div class="education-wrap reveal" data-reveal="up">
+              <div class="education-header">
+                <div class="education-icon-box">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
+                </div>
+                <div>
+                  <h3 class="education-title font-heading">Education</h3>
+                  <p class="education-subtitle">Academic Foundation &amp; Qualifications</p>
+                </div>
+              </div>
+              <div id="education-grid" class="education-grid"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience" class="section-block section-dark">
+          <div class="site-container">
+            <div class="section-header reveal" data-reveal="up">
+              <div class="section-badge glass-panel">
+                <svg class="icon-sm text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg>
+                <span>Work Experience</span>
+              </div>
+              <h2 class="section-title font-heading">
+                Experience &amp; <span class="gradient-text-cyan-blue">Internships</span>
+              </h2>
+              <div class="section-underline"></div>
+            </div>
+
+            <div class="timeline-wrap">
+              <div class="timeline-line" aria-hidden="true"></div>
+              <div id="experience-list" class="experience-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- AI STACK SECTION -->
+        <section id="stack" class="section-block bg-grid-pattern">
+          <div class="site-container">
+            <div class="section-header reveal" data-reveal="up">
+              <div class="section-badge glass-panel">
+                <svg class="icon-sm text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+                <span>Technical Capabilities</span>
+              </div>
+              <h2 class="section-title font-heading">
+                AI <span class="gradient-text-tri">Stack</span>
+              </h2>
+              <p class="section-subtitle">
+                Specialized toolsets, frameworks, and AI paradigms supporting end-to-end intelligent agent engineering.
+              </p>
+              <div class="section-underline"></div>
+            </div>
+
+            <div id="ai-stack-grid" class="stack-grid"></div>
+          </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="section-block section-dark">
+          <div class="site-container">
+            <div class="section-header reveal" data-reveal="up">
+              <div class="section-badge glass-panel">
+                <span>AI Systems Showcase</span>
+              </div>
+              <h2 class="section-title font-heading">
+                Featured <span class="gradient-text-tri">AI Projects</span>
+              </h2>
+              <p class="section-subtitle section-subtitle-wide">
+                Autonomous ReAct agents, stateful LangGraph workflows, and RAG document intelligence engines built with Python.
+              </p>
+              <div class="section-underline"></div>
+            </div>
+
+            <div id="projects-grid" class="projects-grid"></div>
+          </div>
+        </section>
+
+        <!-- AI CONCEPTS SECTION -->
+        <section class="section-block bg-grid-pattern">
+          <div class="site-container">
+            <div class="section-header reveal" data-reveal="up">
+              <div class="section-badge glass-panel">
+                <svg class="icon-sm text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>
+                <span>Core Technical Pillars</span>
+              </div>
+              <h2 class="section-title font-heading">
+                WHAT I <span class="gradient-text-tri">WORK WITH</span>
+              </h2>
+              <p class="section-subtitle">
+                Essential artificial intelligence concepts and paradigms applied across my engineering projects.
+              </p>
+              <div class="section-underline"></div>
+            </div>
+
+            <div id="concepts-grid" class="concepts-grid"></div>
+          </div>
+        </section>
+
+        <!-- CERTIFICATIONS SECTION -->
+        <section id="certifications" class="section-block section-certs section-dark">
+          <div class="site-container">
+            <div class="certs-header">
+              <div class="section-badge glass-panel">
+                <svg class="icon-sm text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg>
+                <span>Credentials</span>
+              </div>
+              <h2 class="certs-title font-heading">
+                Industry <span class="gradient-text-cyan-blue">Certifications</span>
+              </h2>
+              <div class="certs-underline"></div>
+            </div>
+
+            <div id="certifications-grid" class="certifications-grid"></div>
+          </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section-block bg-grid-pattern">
+          <div class="contact-glow" aria-hidden="true"></div>
+          <div class="site-container contact-container">
+            <div class="section-badge glass-panel contact-badge">
+              <span>Get in Touch</span>
+            </div>
+
+            <h2 class="section-title font-heading contact-heading">
+              Let's Build <span class="gradient-text-tri">Intelligent AI Systems</span>
+            </h2>
+
+            <p class="contact-description">
+              Interested in Generative AI, Agentic AI or intelligent AI applications? Let's connect.
+            </p>
+
+            <div class="contact-card glass-panel glow-box-cyan">
+              <!-- Email Copy Row -->
+              <div class="contact-row">
+                <div class="contact-row-left">
+                  <div class="contact-icon-box contact-icon-cyan">
+                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  </div>
+                  <div>
+                    <span class="contact-label">Direct Email</span>
+                    <a id="contact-email-link" href="mailto:134526priyanshu@gmail.com" class="contact-value">134526priyanshu@gmail.com</a>
+                  </div>
+                </div>
+                <button type="button" id="copy-email-btn" class="copy-btn copy-btn-cyan">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                  <span>Copy Email</span>
+                </button>
+              </div>
+
+              <!-- Phone Copy Row -->
+              <div class="contact-row">
+                <div class="contact-row-left">
+                  <div class="contact-icon-box contact-icon-emerald">
+                    <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  </div>
+                  <div>
+                    <span class="contact-label">Phone Number</span>
+                    <a id="contact-phone-link" href="tel:+918769545673" class="contact-value contact-value-phone">+91 8769545673</a>
+                  </div>
+                </div>
+                <button type="button" id="copy-phone-btn" class="copy-btn copy-btn-emerald">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                  <span>Copy Phone</span>
+                </button>
+              </div>
+
+              <!-- Buttons Group -->
+              <div class="contact-actions">
+                <a id="contact-linkedin-link" href="https://www.linkedin.com/in/priyanshu-thakuria-560280291" target="_blank" rel="noopener noreferrer" class="btn-contact-secondary glass-panel">
+                  <svg class="icon-sm text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                  <span>LinkedIn</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- FOOTER -->
+      <footer class="footer">
+        <div class="site-container footer-inner">
+          <div class="footer-brand">
+            <div class="footer-icon-wrap">
+              <div class="footer-icon-inner">
+                <svg class="icon-sm text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+              </div>
+            </div>
+            <div>
+              <span id="footer-name" class="footer-name font-heading">PRIYANSHU THAKURIA</span>
+              <span id="footer-role" class="footer-role">AI / GENAI ENGINEER</span>
+            </div>
+          </div>
+
+          <div class="footer-tagline">
+            <svg class="icon-sm text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>
+            <span>Machine Learning • Generative AI • Agentic AI</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- VOICE AI Q&A MODAL -->
+    <div id="talk-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="talk-modal-title">
+      <div class="modal-card glass-panel">
+        <div class="modal-header">
+          <div class="modal-header-left">
+            <div class="modal-bot-circle">
+              <svg class="icon-md text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+            </div>
+            <div>
+              <h3 id="talk-modal-title" class="modal-title font-heading">Talk with Priyanshu's AI Avatar</h3>
+              <p class="modal-subtitle">Ask questions &amp; hear real-time AI voice answers</p>
+            </div>
+          </div>
+          <button type="button" id="close-talk-modal" class="modal-close-btn" aria-label="Close modal">
+            <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+
+        <div id="modal-transcript" class="modal-transcript hidden">
+          <div class="modal-transcript-label">
+            <svg class="icon-sm animate-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+            <span>Avatar Speaking:</span>
+          </div>
+          <p id="modal-transcript-text"></p>
+        </div>
+
+        <div class="modal-presets-wrap">
+          <label class="modal-presets-label">Click a question to hear Priyanshu answer:</label>
+          <div id="modal-presets-grid" class="modal-presets-grid"></div>
+        </div>
+
+        <form id="modal-query-form" class="modal-form">
+          <input
+            id="modal-query-input"
+            type="text"
+            class="modal-input"
+            placeholder="Ask about my AI projects, RAG, or Agentic workflows..."
+            autocomplete="off"
+          />
+          <button type="submit" id="modal-submit-btn" class="modal-send-btn" disabled aria-label="Send question">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
